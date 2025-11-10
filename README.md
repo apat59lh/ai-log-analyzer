@@ -2,8 +2,7 @@ AI Log Analyzer
 
 This project is an iOS app built with SwiftUI that uses the OpenAI GPT-4o API to interpret
 and summarize logs. It streams real-time responses from the model to provide insights and
-feedback. It also proudces structured outputs from the model detailing counts of message 
-types from logs.
+feedback which can be seen in the 'High Level Overview'. It also proudces structured outputs from the model detailing counts of message types from logs, which can be seen in the 'Summary Statistics'.
 
 The goal is to allow developers to pinpoint patterns, identify issues, and determine courses
 of action from the AI Log Analyzer. 
