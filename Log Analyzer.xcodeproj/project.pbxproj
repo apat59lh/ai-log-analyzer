@@ -6,9 +6,17 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		13EABEAD2EC12CDD00681DE0 /* LogAnalysis.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13EABEAA2EC12A8700681DE0 /* LogAnalysis.swift */; };
+		13EABEAE2EC12CE800681DE0 /* LogAnalyzerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13EABEAC2EC12B6300681DE0 /* LogAnalyzerViewModel.swift */; };
+		13EABEB12EC1340600681DE0 /* OpenAIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13EABEB02EC1305400681DE0 /* OpenAIService.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		13EABE8F2EC1282300681DE0 /* Log Analyzer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Log Analyzer.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		13EABEAA2EC12A8700681DE0 /* LogAnalysis.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogAnalysis.swift; sourceTree = "<group>"; };
+		13EABEAC2EC12B6300681DE0 /* LogAnalyzerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogAnalyzerViewModel.swift; sourceTree = "<group>"; };
+		13EABEB02EC1305400681DE0 /* OpenAIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenAIService.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -33,6 +41,8 @@
 		13EABE862EC1282300681DE0 = {
 			isa = PBXGroup;
 			children = (
+				13EABEAF2EC1303F00681DE0 /* Services */,
+				13EABEAB2EC12B5300681DE0 /* ViewModels */,
 				13EABE9D2EC1288300681DE0 /* Models */,
 				13EABE912EC1282300681DE0 /* Log Analyzer */,
 				13EABE902EC1282300681DE0 /* Products */,
@@ -53,6 +63,22 @@
 				13EABEAA2EC12A8700681DE0 /* LogAnalysis.swift */,
 			);
 			path = Models;
+			sourceTree = "<group>";
+		};
+		13EABEAB2EC12B5300681DE0 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				13EABEAC2EC12B6300681DE0 /* LogAnalyzerViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		13EABEAF2EC1303F00681DE0 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				13EABEB02EC1305400681DE0 /* OpenAIService.swift */,
+			);
+			path = Services;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -129,6 +155,9 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				13EABEAE2EC12CE800681DE0 /* LogAnalyzerViewModel.swift in Sources */,
+				13EABEB12EC1340600681DE0 /* OpenAIService.swift in Sources */,
+				13EABEAD2EC12CDD00681DE0 /* LogAnalysis.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -261,6 +290,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = V77H8L52DN;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -292,6 +322,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = V77H8L52DN;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;

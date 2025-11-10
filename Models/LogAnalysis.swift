@@ -11,7 +11,6 @@ struct LogAnalysis: Codable {
     let infoCount: Int
     let warnCount: Int
     let errorCount: Int
-    let summary: String
     let topErrors: [String]
 }
 
