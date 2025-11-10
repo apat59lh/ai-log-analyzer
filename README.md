@@ -8,7 +8,7 @@ types from logs.
 The goal is to allow developers to pinpoint patterns, identify issues, and determine courses
 of action from the AI Log Analyzer. 
 
-<img width="2064" height="2752" alt="simulator_screenshot_981445A1-C80B-40E3-AA63-ADBD4037EB37" src="https://github.com/user-attachments/assets/69f3cc91-b1bf-4bd9-9398-cfec54b92060" />
+Here's an example analysis of a simple log: 
 
-
+<img width="2064" height="2752" alt="simulator_screenshot_E2000A9C-94C0-4204-9BC2-1DD7BA9DB4C2" src="https://github.com/user-attachments/assets/e397323a-a0c9-4010-83ca-319d34023b14" />
 
